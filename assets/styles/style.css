@@ -1,0 +1,15 @@
+:root{
+    --header-background-color:#152237;
+}
+
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+header{
+    background-color:var(--header-background-color);
+    display:flex;
+    flex-direction: row;
+}
