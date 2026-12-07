@@ -11,5 +11,23 @@
 header{
     background-color:var(--header-background-color);
     display:flex;
+    flex-direction:row;
+    justify-content: space-around;
+    padding:16px;
+}
+
+.left-part{
+    max-width:60wh;
+    display: flex;
+    flex-direction:row;
+}
+
+.left-part img{
+    max-width:10%;
+}
+
+.login{
+    max-width:40wh;
+    display: flex;
     flex-direction: row;
 }
