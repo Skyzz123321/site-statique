@@ -136,7 +136,28 @@ border-radius: 6px;
 }
 
 section{
-    margin:16px;
+    width:100vw;
+    height:auto;
+}
+
+.see-more-btn{
+    width:fit-content;
+    display:block;
+    margin: 0 auto;
+    text-decoration:none;
+    border-radius:6px;
+    padding:10px 20px;
+    margin-top:32px;
+}
+
+.light{
+    background-color:var(--header-background-color);
+    color:var(--white);
+}
+
+.dark{
+    background-color:var(--white);
+    color:var(--header-background-color);
 }
 
 .popular-courses{
@@ -156,6 +177,8 @@ section{
 
 .recent-courses{
     padding:48px;
+    background-color:var(--header-background-color);
+    color:var(--white);
 }
 
 .recent-courses h2{
