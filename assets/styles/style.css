@@ -1,11 +1,13 @@
 :root{
     --header-background-color:#152237;
+    --white:#FFFFFF;
 }
 
 *{
     margin:0px;
     padding:0px;
     box-sizing: border-box;
+    font-family:Montserrat, sans-serif;
 }
 
 header{
@@ -13,21 +15,88 @@ header{
     display:flex;
     flex-direction:row;
     justify-content: space-around;
-    padding:16px;
+    align-items: center;
+    padding:16px 8px;
+}
+
+header a{
+    text-decoration: solid;
+    color:var(--white);
+    font-size:14px;
+}
+
+.header-logo{
+    max-width:6vw;
+    max-height:auto;
 }
 
 .left-part{
-    max-width:60wh;
-    display: flex;
-    flex-direction:row;
+    width:60vw;
+    height:auto;
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
 }
 
-.left-part img{
-    max-width:10%;
+.left-part form{
+    padding:4px 8px;
+    width:24vw;
+    border:1px solid var(--white);
+    border-radius:6px;
+    display:flex;
+    flex-direction:row;
+    justify-content: space-around;
+    align-items:center;
+}
+
+/*
+width: 477;
+height: 40;
+top: 20px;
+left: 603px;
+angle: 0 deg;
+opacity: 1;
+border-width: 1px;
+border-radius: 6px;
+*/
+
+.left-part input{
+    width:90%;
+    height:auto;
+    background-color: var(--header-background-color);
+    border:none;
+    color:var(--white);
+}
+
+.left-part button {
+    width:10%;
+    height:auto;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
 }
 
 .login{
-    max-width:40wh;
-    display: flex;
-    flex-direction: row;
+    display:flex;
+    gap:16px;
+}
+
+.login-btn{
+    background-color:var(--white);
+    border-radius:6px;
+    color:var(--header-background-color);
+    padding:12px 16px;
+}
+
+.register-btn{
+    background: #44DD8A;
+    background: linear-gradient(90deg, rgba(68, 221, 138, 1) 50%, rgba(21, 183, 226, 1) 100%);
+    border-radius:6px;
+    color:var(--header-background-color);
+    padding:12px 16px;
+}
+
+.hero{
+    text-align: center;
+    background-image:url("/assets/images/bg-header.png");
 }
