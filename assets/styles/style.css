@@ -464,10 +464,15 @@ footer{
     background-color: var(--header-background-color);
     display:flex;
     flex-direction: column;
+    height:fit-content;
 }
 
 footer p, a, li{
     color:var(--white);
+}
+
+footer a{
+    text-decoration:none;
 }
 
 .top-part{
