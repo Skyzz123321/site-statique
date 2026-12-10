@@ -16,7 +16,7 @@ body {
     overflow-x: clip;
 }
 
-main > section:not(.about-us) {
+main>section {
     min-height: 50dvh;
     padding: clamp(24px, 4vw, 48px);
 }
@@ -24,11 +24,10 @@ main > section:not(.about-us) {
 header {
     background-color: var(--header-background-color);
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
+    flex-direction: row;
+    justify-content: space-around;
     align-items: center;
-    gap: 16px;
-    padding: 16px clamp(16px, 4vw, 48px);
+    padding: 16px 8px;
 }
 
 header a {
@@ -38,68 +37,63 @@ header a {
 }
 
 .header-logo {
-    width: clamp(48px, 6vw, 90px);
+    max-width: 6vw;
     height: auto;
-    display: block;
 }
 
 .left-part {
-    flex: 1 1 420px;
+    width: 60dvw;
+    height: auto;
     display: flex;
-    flex-wrap: wrap;
+    justify-content: space-around;
     align-items: center;
-    gap: clamp(12px, 3vw, 32px);
-    min-width: 0;
 }
 
 .left-part form {
-    padding: 6px 10px;
-    flex: 1 1 200px;
-    max-width: 340px;
+    padding: 4px 8px;
+    width: 24vw;
     border: 1px solid var(--white);
     border-radius: 6px;
     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
     align-items: center;
-    gap: 8px;
 }
 
 .left-part input {
-    flex: 1;
-    min-width: 0;
+    width: 90%;
+    height: auto;
     background-color: var(--header-background-color);
     border: none;
     color: var(--white);
-    outline: none;
 }
 
 .left-part button {
+    width: 10%;
+    height: auto;
     background-color: transparent;
     border: none;
     cursor: pointer;
-    display: inline-flex;
-    align-items: center;
 }
 
 .login {
     display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+    gap: 16px;
 }
 
 .login-btn {
     background-color: var(--white);
     border-radius: 6px;
     color: var(--header-background-color);
-    padding: 10px 16px;
-    font-weight: 600;
+    padding: 12px 16px;
 }
 
 .register-btn {
+    background: #44DD8A;
     background: linear-gradient(90deg, rgba(68, 221, 138, 1) 50%, rgba(21, 183, 226, 1) 100%);
     border-radius: 6px;
     color: var(--header-background-color);
-    padding: 10px 16px;
-    font-weight: 600;
+    padding: 12px 16px;
 }
 
 .hero {
@@ -306,6 +300,7 @@ header a {
     display: flex;
     align-items: center;
     gap: 12px;
+    color: black;
 }
 
 .advantage-text li img {
@@ -348,6 +343,7 @@ header a {
     align-items: center;
     gap: 12px;
     max-width: 48ch;
+    color: black;
 }
 
 .become-author li img {
@@ -384,8 +380,7 @@ header a {
 }
 
 .about-us-img {
-    aspect-ratio: 1 / 1;
-    width: 100%;
+    aspect-ratio: 7/6;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -401,16 +396,16 @@ header a {
     display: block;
 }
 
-.contact-us h2{
-    padding-top:16px;
-    font-size:32px;
-    font-weight:900;
-    text-align:center;
+.contact-us h2 {
+    padding-top: 16px;
+    font-size: 32px;
+    font-weight: 900;
+    text-align: center;
 }
 
-.contact-us hr{
+.contact-us hr {
     display: block;
-    width:20%;
+    width: 20%;
     height: 1px;
     border: 0;
     border-top: 1px solid #44DD8A;
@@ -422,11 +417,16 @@ header a {
     display: flex;
     flex-direction: column;
     gap: 16px;
-    max-width:90%;
+    max-width: 80dvw;
     margin: 0 auto;
 }
 
+.contact-us form textarea {
+    height: 25dvh;
+}
+
 .name-and-email {
+    padding-bottom: 16px;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 64px;
@@ -435,7 +435,7 @@ header a {
 .contact-us input,
 .contact-us textarea {
     background-color: var(--header-background-color);
-    color:var(--white);
+    color: var(--white);
     width: 100%;
     min-width: 0;
     padding: 12px 14px;
@@ -448,10 +448,11 @@ header a {
     resize: vertical;
 }
 
-.contact-us button{
-    align-self:center;
+.contact-us button {
+    align-self: center;
     padding: 10px 24px;
-    width:20%;
+    margin-top: 16px;
+    width: 20%;
     border: none;
     border-radius: 6px;
     background-color: var(--pastel-green);
@@ -460,58 +461,223 @@ header a {
     cursor: pointer;
 }
 
-footer{
+.transition-line {
+    display: block;
+    background: linear-gradient(90deg, rgba(68, 221, 138, 1) 50%, rgba(21, 183, 226, 1) 100%);
+    padding-top: 2dvh;
+}
+
+footer {
     background-color: var(--header-background-color);
-    display:flex;
+    display: flex;
     flex-direction: column;
-    height:fit-content;
+    height: fit-content;
+    gap: 32px;
+    padding: 64px;
 }
 
-footer p, a, li{
-    color:var(--white);
+footer p,
+footer a,
+footer li {
+    color: var(--white);
 }
 
-footer a{
-    text-decoration:none;
+footer a {
+    text-decoration: none;
 }
 
-.top-part{
-    display:flex;
+.top-part {
+    display: flex;
     flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    width: 100%;
 }
 
-.top-part img[src$="logo.png"]{
-    display:inline-block;
-    width:15%;
-    height:auto;
+.top-part h4 {
+    font-weight: 800;
+    color: white;
+    padding: 24px 0px;
 }
 
-@media (max-width: 960px) {
+img.footer-logo {
+    display: inline-block;
+    width: 15dvw;
+    height: auto;
+}
+
+.top-part .legal-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.top-part .contact-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.top-part .contact-details ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.top-part .contact-details li {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: white;
+    max-width: 20ch;
+}
+
+.top-part .contact-details li img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.top-part .contact-details img {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+}
+
+.legal,
+.contact-details,
+.footer-login {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-login {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-login>.login-btn,
+.footer-login>.register-btn {
+    width: 10dvw;
+    text-align: center;
+}
+
+footer hr {
+    display: block;
+    width: 100%;
+    height: 1px;
+    border: 0;
+    border-top: 1px solid #44DD8A;
+    margin: 0;
+}
+
+.bottom-part {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+}
+
+.social-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+@media screen and (max-width:767px) {
+    .login, .left-part form, .left-part a {
+        display:none;
+    }
+
+    .left-part {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .header-logo{
+        max-width:20dvw;
+        height:auto;
+    }
+
     .course-row {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        display:flex;
+        flex-direction: column;
+        gap: 28px;
+        margin-top: 24px;
     }
 
-    .review-grid,
-    .advantages,
-    .become-author,
-    .about-us {
-        grid-template-columns: 1fr;
+    .review-grid{
+        display:flex;
+        flex-direction: column;
+        align-items:center;
     }
 
-    .become-author img[src$="become-author.png"] {
-        order: 2;
+    .review{
+        align-items:center;
     }
-}
 
-@media (max-width: 960px) {
-    .about-us {
-        grid-template-columns: 1fr;
+    .review img{
+        margin: 0 auto;
     }
-}
 
-@media (max-width: 600px) {
-    .course-row,
-    .name-and-email {
-        grid-template-columns: 1fr;
+    .advantages{
+        display:flex;
+        flex-direction: column;
+        align-items:center;
+    }
+
+    .advantages h2{
+        text-align:center;
+    }
+
+    .become-author{
+        display:flex;
+        flex-direction: column;
+    }
+
+    .become-author img{
+        order:0;
+    }
+
+    .about-us{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .name-and-email{
+        display:flex;
+        flex-direction: column;
+        gap:24px;
+    }
+
+    .contact-us button{
+        width:80dvw;
+    }
+
+    .top-part{
+        display:flex;
+        flex-direction: column;
+        align-items:center;
+    }
+
+    img.footer-logo{
+        width:70dvw;
+    }
+
+    .top-part h4{
+        text-align:center;
+    }
+
+    .legal-links{
+        text-align:center;
+    }
+
+    .footer-login, footer hr, .bottom-part{
+        display:none;
     }
 }
